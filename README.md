@@ -101,6 +101,12 @@ here, against the public keys below.
    ```
 
    It must say `OK` for the binary.
+4. Install the binary as `myco`, and keep `myco-release.signed` beside it,
+   in the same directory. `myco upgrade` sends machines only the builds of
+   a signed release, and `myco self-update` reads that file. Then run
+   `myco self-update --version VERSION` with the release's version: it
+   puts the release's builds for machines (`myco-linux-amd64`,
+   `myco-linux-arm64`) beside `myco`.
 
 ## Public keys
 
